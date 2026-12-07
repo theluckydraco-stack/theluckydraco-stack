@@ -10,7 +10,7 @@ A threat-informed defensive research project focused on how attacks against bank
 
 The project connects current and historical financial-sector threat activity to the evidence a defender would need to see it: identity and MFA records, endpoint and network telemetry, cloud and SaaS audit logs, developer activity, supplier access, customer-support records, payment events and fraud signals. It includes actor and campaign analysis, MITRE ATT&CK mapping, financial-SOC telemetry requirements and detection specifications designed around recurring attack paths rather than actor names alone.
 
-[View the Digital Financial Services Threat Landscape](https://github.com/theluckydraco-stack/blue-team-level-1-portfolio-/tree/main/threat-intelligence/financial-sector-threat-landscape)
+[View the Digital Financial Services Threat Landscape](https://github.com/theluckydraco-stack/financial-sector-threat-landscape)
 
 ### MISP Threat Intelligence Investigation Workflow
 
@@ -104,7 +104,7 @@ Python · Identity Security · ITDR · Detection Engineering · SIEM · Windows 
 ## Links
 
 - [LinkedIn](https://www.linkedin.com/in/kos09)
-- [Digital Financial Services Threat Landscape](https://github.com/theluckydraco-stack/blue-team-level-1-portfolio-/tree/main/threat-intelligence/financial-sector-threat-landscape)
+- [Digital Financial Services Threat Landscape](https://github.com/theluckydraco-stack/financial-sector-threat-landscape)
 - [MISP Threat Intelligence Investigation Workflow](https://github.com/theluckydraco-stack/blue-team-level-1-portfolio-/tree/main/threat-intelligence/misp-threat-intelligence-platform-lab)
 - [Forensic Evidence Acquisition and Recovery](https://github.com/theluckydraco-stack/blue-team-level-1-portfolio-/tree/main/digital-forensics/forensic-evidence-acquisition-and-recovery)
 - [Memory-Based Incident Triage with Volatility](https://github.com/theluckydraco-stack/blue-team-level-1-portfolio-/tree/main/digital-forensics/memory-based-incident-triage)
